@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แบบทดสอบ MBTI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo"><a href="index.html">MBTI Guide</a></div>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="test.html">แบบทดสอบบุคลิกภาพ</a>
+    </nav>
+  </header>
+  <section class="hero explorer">
+    <h1>แบบทดสอบบุคลิกภาพ MBTI</h1>
+    <p>ตอบคำถามต่อไปนี้โดยเลือกตัวเลือกที่ตรงกับความเป็นตัวคุณมากที่สุด แต่ละข้อไม่มีถูกผิด เมื่อทำครบทุกข้อแล้ว คุณจะได้รหัสบุคลิกภาพ 4 ตัวและคำอธิบายสั้น ๆ</p>
+  </section>
+
+  <section>
+    <form id="mbtiForm" class="quiz-form">
+      <h2>คำถาม</h2>
+      <!-- Energy: Extraversion vs Introversion -->
+      <div class="quiz-question">
+        <p>1. หลังจากไปงานสังสรรค์ใหญ่ คุณมักจะรู้สึก:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q1" value="E" required> มีพลังและพร้อมจะพบปะผู้คนต่อ (A)</label>
+          <label><input type="radio" name="q1" value="I"> เหนื่อยและอยากอยู่คนเดียว (B)</label>
+        </div>
+      </div>
+      <div class="quiz-question">
+        <p>2. เมื่อเจอปัญหา คุณมักจะ:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q2" value="E" required> พูดคุยกับผู้อื่นเพื่อหาทางออก (A)</label>
+          <label><input type="radio" name="q2" value="I"> คิดและไตร่ตรองด้วยตนเอง (B)</label>
+        </div>
+      </div>
+      <div class="quiz-question">
+        <p>3. คำไหนสะท้อนคุณมากกว่า:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q3" value="E" required> ชอบเข้าสังคม (A)</label>
+          <label><input type="radio" name="q3" value="I"> สงบขรึม (B)</label>
+        </div>
+      </div>
+      <!-- Information: Sensing vs Intuition -->
+      <div class="quiz-question">
+        <p>4. เมื่อเรียนรู้อะไรใหม่ คุณชอบ:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q4" value="S" required> ทำตามขั้นตอนทีละขั้น (A)</label>
+          <label><input type="radio" name="q4" value="N"> ดูภาพรวมและแนวคิดกว้าง ๆ (B)</label>
+        </div>
+      </div>
+      <div class="quiz-question">
+        <p>5. ในการตัดสินใจ คุณพึ่งพา:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q5" value="S" required> ประสบการณ์ที่ผ่านมาและข้อเท็จจริงที่จับต้องได้ (A)</label>
+          <label><input type="radio" name="q5" value="N"> ความเป็นไปได้ในอนาคตและทฤษฎี (B)</label>
+        </div>
+      </div>
+      <div class="quiz-question">
+        <p>6. คำไหนถูกใจคุณมากกว่า:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q6" value="S" required> ใช้งานได้จริง (A)</label>
+          <label><input type="radio" name="q6" value="N"> จินตนาการกว้าง (B)</label>
+        </div>
+      </div>
+      <!-- Decision: Thinking vs Feeling -->
+      <div class="quiz-question">
+        <p>7. เมื่อจะตัดสินใจสำคัญ คุณให้ความสำคัญกับ:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q7" value="T" required> การวิเคราะห์อย่างมีเหตุผลและข้อมูลเชิงวัตถุ (A)</label>
+          <label><input type="radio" name="q7" value="F"> ผลกระทบต่อผู้คนและค่านิยมส่วนตัว (B)</label>
+        </div>
+      </div>
+      <div class="quiz-question">
+        <p>8. ในการโต้วาที คุณใส่ใจมากกว่า:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q8" value="T" required> ชนะด้วยตรรกะที่ถูกต้อง (A)</label>
+          <label><input type="radio" name="q8" value="F"> รักษาความกลมเกลียวและมุมมองทุกฝ่าย (B)</label>
+        </div>
+      </div>
+      <div class="quiz-question">
+        <p>9. คำไหนสื่อถึงคุณมากกว่า:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q9" value="T" required> เป็นกลางและเป็นเหตุผล (A)</label>
+          <label><input type="radio" name="q9" value="F"> มีความเห็นอกเห็นใจ (B)</label>
+        </div>
+      </div>
+      <!-- Lifestyle: Judging vs Perceiving -->
+      <div class="quiz-question">
+        <p>10. ในชีวิตประจำวัน คุณชอบ:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q10" value="J" required> วางแผนอย่างละเอียด (A)</label>
+          <label><input type="radio" name="q10" value="P"> ปล่อยให้ไหลไปตามสถานการณ์ (B)</label>
+        </div>
+      </div>
+      <div class="quiz-question">
+        <p>11. เวลาทำงานโปรเจกต์ คุณมัก:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q11" value="J" required> ทำทีละงานจนเสร็จก่อนค่อยทำงานถัดไป (A)</label>
+          <label><input type="radio" name="q11" value="P"> ทำหลายงานสลับกันไป (B)</label>
+        </div>
+      </div>
+      <div class="quiz-question">
+        <p>12. คำใดอธิบายคุณได้ดีกว่า:</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q12" value="J" required> เป็นระบบ (A)</label>
+          <label><input type="radio" name="q12" value="P"> ยืดหยุ่น (B)</label>
+        </div>
+      </div>
+      <button type="submit" class="cta">ส่งคำตอบ</button>
+      <div id="result" class="quiz-result"></div>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MBTI Guide</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
